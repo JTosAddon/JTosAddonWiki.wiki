@@ -11,10 +11,56 @@
 # 主な型の関数
 
 ## Frame
+
+表示関連
+
+___
 ### `ShowWindow(1 or 0)`
-  * frameの表示・非表示  
+* frameの表示・非表示  
+
+### `ToggleFrame()`
+* frameの表示・非表示を切り替える
+
+### `Resize(w,h)`
+* frameの大きさを変更する
+
+___
+### `SetPos(x,y)`
+* 座標(x,y)にフレームの位置を変更する
+
+#### `MoveFrame(x,y)`
+* 現在地よりフレーム位置を(x,y)だけ平行移動させる
+
+子要素関連
+___
+#### `GetChild(ChildName)`
+* ChildName(string):子要素の名前
+* 名前がChlidNameの子要素を取得
+
+#### `GetChildRecursively(ChildName);`
+* ChildName(string):子要素の名前
+* 名前がChlidNameの子要素を再帰的に取得
+
+###  `RemoveAllChild()`
+* frameの全子要素を削除する
+
+### `GetChildCount()`
+* 返り値：number
+* 子要素の数を取得し、numberで返す
+
+### `RemoveChild()`
+* 
+
+### `GetChildByIndex(n)`
+* 返り値：Object
+* n番目の子要素を取得する
+
+### `RemoveChildByIndex(n)`
+* n番目の子要素を削除する
+
 
 ## GroupBox  
+
 
 ## RichText
 ### `SetText({option}string{/})`
