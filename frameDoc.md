@@ -1,16 +1,16 @@
 # 主な関数
 ### `ui.GetFrame(FrameName)`
-* 
+* null
 ### `ui.ToggleFrame("FrameName");`
-* 
+* null
 ### `FrameObj:GetChild(ChildName)`
-* 
+* null
 ### `GET_CHILD(FrameObj, ChildName, "ui::CType")`
 * 返り値：
 ### `GET_CHILD_RECURSIVELY(FrameObj, ChildName, "ui::CType");`
 * 返り値：
 ### `tolua.cast(FrameObj,"ui::type")`
-* 
+* null
 ### `FrameObj:CreateControl(type,Name,x,y,w,h)`
 * 返り値：
 * type(string)：slotなど，全て小文字，詳細はframe要素で扱える型を参照
