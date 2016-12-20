@@ -1,26 +1,33 @@
 # 主な関数
 ### `ui.GetFrame(FrameName)`
-* null
+* null  
+
 ### `ui.ToggleFrame("FrameName");`
-* null
+* null  
+
 ### `FrameObj:GetChild(ChildName)`
-* null
+* null  
+
 ### `GET_CHILD(FrameObj, ChildName, "ui::CType")`
-* 返り値：
+* 返り値：  
+
 ### `GET_CHILD_RECURSIVELY(FrameObj, ChildName, "ui::CType");`
-* 返り値：
+* 返り値：  
+
 ### `tolua.cast(FrameObj,"ui::type")`
-* null
+* null  
+
 ### `FrameObj:CreateControl(type,Name,x,y,w,h)`
-* 返り値：
-* type(string)：slotなど，全て小文字，詳細はframe要素で扱える型を参照
-* Name(string)：オブジェクトの名前，兄弟に同じ名前があることは好ましくない
-* FrameOnjの子要素として、座標(x,y)に幅：w 高さ：h　Frameを作成する
+* 返り値：  
+* type(string)：slotなど，全て小文字，詳細はframe要素で扱える型を参照  
+* Name(string)：オブジェクトの名前，兄弟に同じ名前があることは好ましくない  
+* FrameOnjの子要素として、座標(x,y)に幅：w 高さ：h　Frameを作成する  
+
 ### `FrameObj:CreateOrGetControl(type,Name,x,y,w,h)`
-* 返り値：
-* type(string)：slotなど，全て小文字，詳細はframe要素で扱える型を参照
-* Name(string)：オブジェクトの名前，兄弟に同じ名前があることは好ましくない
-* FrameOnjの子要素として、座標(x,y)に幅：w 高さ：h　のFrameを作成又は取得する
+* 返り値：  
+* type(string)：slotなど，全て小文字，詳細はframe要素で扱える型を参照  
+* Name(string)：オブジェクトの名前，兄弟に同じ名前があることは好ましくない  
+* FrameOnjの子要素として、座標(x,y)に幅：w 高さ：h　のFrameを作成又は取得する  
 
 ___
 
