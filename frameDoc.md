@@ -1,13 +1,3 @@
-# 主な関数
-### `ui.GetFrame(FrameName)`
-## `ui.ToggleFrame("FrameName");`
-## `frameObj:GetChild("childName")`
-## `GET_CHILD(frameObj, "childName", "ui::type")`
-## `GET_CHILD_RECURSIVELY(frameObj, "childName", "ui::type");`
-## `frameObj:CreateControl(type,name,x,y,w,h)`
-## `frameonj:CreateOrGetControl(type,name,x,y,w,h)`
-## `tolua.cast(frameObj,"ui::type")`
-
 # 主な型の関数
 
 ## Frame
