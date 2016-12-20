@@ -1,14 +1,30 @@
 # 主な関数
 ### `ui.GetFrame(FrameName)`
-## `ui.ToggleFrame("FrameName");`
-## `frameObj:GetChild("childName")`
-## `GET_CHILD(frameObj, "childName", "ui::type")`
-## `GET_CHILD_RECURSIVELY(frameObj, "childName", "ui::type");`
-## `frameObj:CreateControl(type,name,x,y,w,h)`
-## `frameonj:CreateOrGetControl(type,name,x,y,w,h)`
-## `tolua.cast(frameObj,"ui::type")`
+* 
+### `ui.ToggleFrame("FrameName");`
+* 
+### `FrameObj:GetChild(ChildName)`
+* 
+### `GET_CHILD(FrameObj, ChildName, "ui::CType")`
+* 返り値：
+### `GET_CHILD_RECURSIVELY(FrameObj, ChildName, "ui::CType");`
+* 返り値：
+### `tolua.cast(FrameObj,"ui::type")`
+* 
+### `FrameObj:CreateControl(type,Name,x,y,w,h)`
+* 返り値：
+* type(string)：slotなど，全て小文字，詳細はframe要素で扱える型を参照
+* Name(string)：オブジェクトの名前，兄弟に同じ名前があることは好ましくない
+* FrameOnjの子要素として、座標(x,y)に幅：w 高さ：h　Frameを作成する
+### `FrameObj:CreateOrGetControl(type,Name,x,y,w,h)`
+* 返り値：
+* type(string)：slotなど，全て小文字，詳細はframe要素で扱える型を参照
+* Name(string)：オブジェクトの名前，兄弟に同じ名前があることは好ましくない
+* FrameOnjの子要素として、座標(x,y)に幅：w 高さ：h　のFrameを作成又は取得する
 
-# 主な型の関数
+___
+
+# 主な型(type)の関数
 
 ## Frame
 
@@ -24,20 +40,19 @@ ___
 ### `Resize(w,h)`
 * frameの大きさを変更する
 
-___
 ### `SetPos(x,y)`
 * 座標(x,y)にフレームの位置を変更する
 
-#### `MoveFrame(x,y)`
+### `MoveFrame(x,y)`
 * 現在地よりフレーム位置を(x,y)だけ平行移動させる
 
 子要素関連
 ___
-#### `GetChild(ChildName)`
+### `GetChild(ChildName)`
 * ChildName(string):子要素の名前
 * 名前がChlidNameの子要素を取得
 
-#### `GetChildRecursively(ChildName);`
+### `GetChildRecursively(ChildName);`
 * ChildName(string):子要素の名前
 * 名前がChlidNameの子要素を再帰的に取得
 
@@ -58,26 +73,34 @@ ___
 ### `RemoveChildByIndex(n)`
 * n番目の子要素を削除する
 
+___
 ## GroupBox  
 
-
+___
 ## RichText
-### `SetText({option}string{/})`
- * 文字列を埋め込む  
+### `SetText({option}massage{/})`
+* massage(string):出力したい文字列
+* 文字列を埋め込む
+* {option}{/}で囲むことでサイズなどを指定できる 
 
 #### option
   * {#FFFFFF} 文字色指定  
   * {s16}文字サイズ指定  
   * {@st41} スタイルシート指定（色とかサイズ一括。stylesheet.xmlに定義あり）
 
+### ex) `frame:SetText("{#FF0000} {s20} hogehoge {/}{/}")`
+
+___
 ## Icon
 
+___
 ## Slot
 
+___
 ## Button
 
-
-## frame要素で扱える型 
+___
+# frame要素で扱える型 
 ```
 [AddOnTimer]
 [AdvListBox]
