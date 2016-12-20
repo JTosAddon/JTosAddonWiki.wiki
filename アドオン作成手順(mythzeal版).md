@@ -1,4 +1,4 @@
-# アドオン作成手順(mythzeal版)
+# アドオン作成手順
 
 ## Tools
 ### IPFUnpacker
