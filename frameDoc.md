@@ -1,6 +1,6 @@
 # 主な関数
-## `ui.GetFrame(frameName)`
-## `ui.ToggleFrame("indunplus");`
+### `ui.GetFrame(FrameName)`
+## `ui.ToggleFrame("FrameName");`
 ## `frameObj:GetChild("childName")`
 ## `GET_CHILD(frameObj, "childName", "ui::type")`
 ## `GET_CHILD_RECURSIVELY(frameObj, "childName", "ui::type");`
@@ -58,7 +58,6 @@ ___
 ### `RemoveChildByIndex(n)`
 * n番目の子要素を削除する
 
-
 ## GroupBox  
 
 
@@ -66,9 +65,9 @@ ___
 ### `SetText({option}string{/})`
  * 文字列を埋め込む  
 #### option
-    * {#FFFFFF} 文字色指定  
-    * {s16}文字サイズ指定  
-    * {@st41} スタイルシート指定（色とかサイズ一括。stylesheet.xmlに定義あり）
+  * {#FFFFFF} 文字色指定  
+  * {s16}文字サイズ指定  
+  * {@st41} スタイルシート指定（色とかサイズ一括。stylesheet.xmlに定義あり）
 
 ## Icon
 
