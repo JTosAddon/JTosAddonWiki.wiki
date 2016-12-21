@@ -2,7 +2,7 @@
 
 ## 画像の乗っけ方
 
-1. [images](github.com/JTosAddon/JTosAddonWiki/tree/master/images)にアクセス
+1. [images](https://github.com/JTosAddon/JTosAddonWiki/tree/master/images)にアクセス
 
 2. upload fileを選んで画像をUPします  
 
