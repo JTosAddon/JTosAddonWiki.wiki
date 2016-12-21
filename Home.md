@@ -1,12 +1,16 @@
+## テンプレとか作業の仕方とかメモとか
+[画像の乗っけ方](../about)
 ## 概要
-[アドオンの作り方](https://github.com/JTosAddon/JTosAddonWiki/wiki/%E3%82%A2%E3%83%89%E3%82%AA%E3%83%B3%E3%81%AE%E4%BD%9C%E3%82%8A%E6%96%B9)  
-[様々なIDについて](https://github.com/JTosAddon/JTosAddonWiki/wiki/%E6%A7%98%E3%80%85%E3%81%AAID%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)  
-[Frameについて](https://github.com/JTosAddon/JTosAddonWiki/wiki/Frame%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)  
+[アドオンの作り方](../アドオンの作り方)  
+[アドオン作成手順(mythzeal版)](../アドオン作成手順(mythzeal版))  
+[様々なIDについて](../様々なIDについて)  
+[Frameについて](../Frameについて)  
 
 ## document
-[frame](https://github.com/JTosAddon/JTosAddonWiki/wiki/frameDoc)
+[frame](../frameDoc)
+[item](../itemDoc)
 
 ## 関数リスト
-[frameの型で扱える関数](https://github.com/JTosAddon/JTosAddonWiki/wiki/frameTypeFuncList)  
-[sessionで扱える関数](https://github.com/JTosAddon/JTosAddonWiki/wiki/sessionFuncList)  
-[uiで扱える関数](https://github.com/JTosAddon/JTosAddonWiki/wiki/uiFuncList)
+[frameの型で扱える関数](../frameTypeFuncList)  
+[sessionで扱える関数](../sessionFuncList)  
+[uiで扱える関数](../uiFuncList)
