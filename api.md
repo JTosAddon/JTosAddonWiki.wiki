@@ -1,12 +1,13 @@
+## acutil
 
 ### `acutil.addThousandsSeparator(number)`
 * 返り値（string）  
-* 数値をカンマ区切りの文字列で返す  
+* 数値を3桁毎にカンマ区切りした文字列を返す  
 
 ### `acutil.tostring(var)`
 * 返り値（string）  
 * 引数を文字列にして返す  
-* bool型のtrueやfalse,nilなどを文字列にする時に使用する  
+* bool型のtrueやfalse,nilなどを文字列に変換する時に使用する  
 
 ### `acutil.getStatPropertyFromPC(typeStr, statStr, pc)`
 * プレイヤーのステータスを返す  
@@ -14,11 +15,11 @@
 
 ### `acutil.textControlFactory(attributeName, isMainSection)`
 * 例えばSPRは内部でMMAとなっている   
-* そうした文字列を変換するが、英語用   
+* そうした文字列を変換するが、ITos用   
 
 ### `acutil.getItemRarityColor(itemObj)`
 * 返り値（string）：カラーコード(FFFFFFなど)  
-* アイテムのIESobjectを与えるとレアリティに応じたカラーコードが帰る  
+* アイテムのIESObjectを与えるとレアリティに応じたカラーコードが帰る  
 
 ### `acutil.setupHook(newFunction, hookedFunctionStr)`
 * newFunction(function)：自分が新しく作成した関数  
