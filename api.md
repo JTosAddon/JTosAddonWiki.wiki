@@ -1,32 +1,52 @@
 ## acutil
 
 ### `acutil.addThousandsSeparator(number)`
-* 返り値（string）  
-* 数値を3桁毎にカンマ区切りした文字列を返す  
+#### parameter
+* `number` number : 数値
+
+#### return
+* `string` : 数値を3桁毎にカンマ区切りした文字列
+
+#### description
+* 引数の数値を3桁毎にカンマ区切りした文字列を返す  
 
 ### `acutil.tostring(var)`
-* 返り値（string）  
+#### parameter
+* `number bool` var : 文字列する値
+
+#### return
+* `string` : 引数を文字列に変換したもの
+
+#### description
 * 引数を文字列にして返す  
 * bool型のtrueやfalse,nilなどを文字列に変換する時に使用する  
 
 ### `acutil.getStatPropertyFromPC(typeStr, statStr, pc)`
-* プレイヤーのステータスを返す  
+#### description
+* プレイヤーのステータスを返す    
 * ジョブ基礎値や振った値、ボーナスなどを取得できる  
 
-### `acutil.textControlFactory(attributeName, isMainSection)`
-* 例えばSPRは内部でMMAとなっている   
-* そうした文字列を変換するが、ITos用   
-
 ### `acutil.getItemRarityColor(itemObj)`
-* 返り値（string）：カラーコード(FFFFFFなど)  
-* アイテムのIESObjectを与えるとレアリティに応じたカラーコードが帰る  
+#### parameter
+* `object` itemObj : itemのIES Object
+
+#### return
+* `string` : カラーコード(FFFFFFなど) 
+
+#### description
+* アイテムのIESObjectを与えるとレアリティに応じたカラーコードを返えす
 
 ### `acutil.setupHook(newFunction, hookedFunctionStr)`
-* newFunction(function)：自分が新しく作成した関数  
-* hookedFunctionStr（string）：置き換える関数の **文字列**  
+#### parameter
+* `function` newFunction : 自分が新しく作成した関数     
+* `string` hookedFunctionStr : 置き換える関数名
+
+#### description
 * すでに存在する関数に自作の関数などを上書きする  
 * 元の関数は`_G['HOGE_OLD']`のように_OLDを加え保存される
+
 * 下記のものと同じ 
+
 ```lua
 HOGE_HOOK = function()end
 _G['HOGE_OLD'] = _G['HOGE']
@@ -34,11 +54,13 @@ _G['HOGE'] = HOGE_HOOK
 ```
 
 ### `setupEvent(myAddon, functionNameAbs, myFunctionName)`
-* myAddon：ON_INITなどの引数にあるaddon  
-* functionNameAbs（string）：紐付けられる関数名  
-* myFunctionName（string）：紐付ける関数名  
-* 自作の関数を既存の関数が呼び出された時に、同時に呼び出すように紐付ける  
+#### parameter
+* `string` myAddon : ON_INITなどの引数にあるアドオン    
+* `string` functionNameAbs : 紐付けられる関数名  
+* `string` myFunctionName : 紐付ける関数名    
 
+#### description
+* 自作の関数を既存の関数が呼び出された時に、同時に呼び出すように紐付ける  
 
 ### `acutil.saveJSON(path, tbl)`
 * null  
