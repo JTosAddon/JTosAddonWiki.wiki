@@ -1,6 +1,6 @@
 ## acutil
 
-### `acutil.addThousandsSeparator(number)`
+### acutil.addThousandsSeparator(number)
 #### parameter
 * `number` number : 数値
 
@@ -10,7 +10,8 @@
 #### description
 * 引数の数値を3桁毎にカンマ区切りした文字列を返す  
 
-### `acutil.tostring(var)`
+___
+### acutil.tostring(var)
 #### parameter
 * `number bool` var : 文字列する値
 
@@ -21,12 +22,14 @@
 * 引数を文字列にして返す  
 * bool型のtrueやfalse,nilなどを文字列に変換する時に使用する  
 
-### `acutil.getStatPropertyFromPC(typeStr, statStr, pc)`
+___
+### acutil.getStatPropertyFromPC(typeStr, statStr, pc)
 #### description
 * プレイヤーのステータスを返す    
 * ジョブ基礎値や振った値、ボーナスなどを取得できる  
 
-### `acutil.getItemRarityColor(itemObj)`
+___
+### acutil.getItemRarityColor(itemObj)
 #### parameter
 * `object` itemObj : itemのIES Object
 
@@ -36,7 +39,8 @@
 #### description
 * アイテムのIESObjectを与えるとレアリティに応じたカラーコードを返えす
 
-### `acutil.setupHook(newFunction, hookedFunctionStr)`
+___
+### acutil.setupHook(newFunction, hookedFunctionStr)
 #### parameter
 * `function` newFunction : 自分が新しく作成した関数     
 * `string` hookedFunctionStr : 置き換える関数名
@@ -53,7 +57,8 @@ _G['HOGE_OLD'] = _G['HOGE']
 _G['HOGE'] = HOGE_HOOK
 ```
 
-### `setupEvent(myAddon, functionNameAbs, myFunctionName)`
+___
+### setupEvent(myAddon, functionNameAbs, myFunctionName)
 #### parameter
 * `string` myAddon : ON_INITなどの引数にあるアドオン    
 * `string` functionNameAbs : 紐付けられる関数名  
@@ -62,13 +67,15 @@ _G['HOGE'] = HOGE_HOOK
 #### description
 * 自作の関数を既存の関数が呼び出された時に、同時に呼び出すように紐付ける  
 
-### `acutil.saveJSON(path, tbl)`
+### acutil.saveJSON(path, tbl)
 * null  
 
-### `acutil.loadJSON(path, tblMerge, ignoreError)`
+___
+### acutil.loadJSON(path, tblMerge, ignoreError)
 * null  
 
-### `acutil.slashCommand(cmd, fn) `
+___
+### acutil.slashCommand(cmd, fn) 
 #### parameter
 * `string` cmd : 登録するコマンド  
 * `function` fn :  実行される関数  
