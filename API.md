@@ -1,4 +1,4 @@
-
+# acutil
 ## acutil.addThousandsSeparator(number)
 ### parameter
 * `number` number : 数値
