@@ -1,51 +1,50 @@
-## acutil
 
-### acutil.addThousandsSeparator(number)
-#### parameter
+## acutil.addThousandsSeparator(number)
+### parameter
 * `number` number : 数値
 
-#### return
+### return
 * `string` : 数値を3桁毎にカンマ区切りした文字列
 
-#### description
+### description
 * 引数の数値を3桁毎にカンマ区切りした文字列を返す  
 
-___
-### acutil.tostring(var)
-#### parameter
+
+## acutil.tostring(var)
+### parameter
 * `number bool` var : 文字列する値
 
-#### return
+### return
 * `string` : 引数を文字列に変換したもの
 
-#### description
+### description
 * 引数を文字列にして返す  
 * bool型のtrueやfalse,nilなどを文字列に変換する時に使用する  
 
-___
-### acutil.getStatPropertyFromPC(typeStr, statStr, pc)
-#### description
+
+## acutil.getStatPropertyFromPC(typeStr, statStr, pc)
+### description
 * プレイヤーのステータスを返す    
 * ジョブ基礎値や振った値、ボーナスなどを取得できる  
 
-___
-### acutil.getItemRarityColor(itemObj)
-#### parameter
+
+## acutil.getItemRarityColor(itemObj)
+### parameter
 * `object` itemObj : itemのIES Object
 
-#### return
+### return
 * `string` : カラーコード(FFFFFFなど) 
 
-#### description
+### description
 * アイテムのIESObjectを与えるとレアリティに応じたカラーコードを返えす
 
-___
-### acutil.setupHook(newFunction, hookedFunctionStr)
-#### parameter
+
+## acutil.setupHook(newFunction, hookedFunctionStr)
+### parameter
 * `function` newFunction : 自分が新しく作成した関数     
 * `string` hookedFunctionStr : 置き換える関数名
 
-#### description
+### description
 * すでに存在する関数に自作の関数などを上書きする  
 * 元の関数は`_G['HOGE_OLD']`のように_OLDを加え保存される
 
@@ -57,33 +56,33 @@ _G['HOGE_OLD'] = _G['HOGE']
 _G['HOGE'] = HOGE_HOOK
 ```
 
-___
-### setupEvent(myAddon, functionNameAbs, myFunctionName)
-#### parameter
+
+## setupEvent(myAddon, functionNameAbs, myFunctionName)
+### parameter
 * `string` myAddon : ON_INITなどの引数にあるアドオン    
 * `string` functionNameAbs : 紐付けられる関数名  
 * `string` myFunctionName : 紐付ける関数名    
 
-#### description
+### description
 * 自作の関数を既存の関数が呼び出された時に、同時に呼び出すように紐付ける  
 
-### acutil.saveJSON(path, tbl)
+## acutil.saveJSON(path, tbl)
 * null  
 
-___
-### acutil.loadJSON(path, tblMerge, ignoreError)
+
+## acutil.loadJSON(path, tblMerge, ignoreError)
 * null  
 
-___
-### acutil.slashCommand(cmd, fn) 
-#### parameter
+
+## acutil.slashCommand(cmd, fn) 
+### parameter
 * `string` cmd : 登録するコマンド  
 * `function` fn :  実行される関数  
 
-#### return
+### return
 * (none)
 
-#### description
+### description
 * /コマンドを登録する,cmdには`'/dev'`のように書く
 
 
