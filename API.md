@@ -1,3 +1,6 @@
+  <style type="text/css">
+    h2 {color: blue; font-size: 120%}
+  </style>
 # acutil
 ## acutil.addThousandsSeparator(number)
 ### *parameter*
