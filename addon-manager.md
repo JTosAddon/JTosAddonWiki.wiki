@@ -14,6 +14,11 @@ ___
 ①と②にアドオンの名前を入力する(この名前はaddons.jsonのreleasetagに入力する)  
 
 ___
+![](https://github.com/JTosAddon/JTosAddonWiki/blob/master/images/uploadfile.png)
+①に暗号化したipfファイルを名前にハイフンとバージョン付けてアップロードする(このバージョンはaddons.jsonのバージョンに合わせる)  
+例）experienceviewer-v1.0.0.ipf
+
+___
 [Addons](https://github.com/JTosAddon/Addons/blob/master/addons.json) に下記の例のようにあなたのアカウント名とリポジトリ名を編集又はプルリクエストで追記する  
 
 ```json
@@ -71,7 +76,7 @@ ___
 
 `name`: アドオンマネージャーで表示される名前。何でもいい。(日本語可だが、英語の方が望ましい)
 
-`releaseTag`: あなたのリポジトリで管理されているリリースのタイトル
+`releaseTag`: あなたのリポジトリで管理されているリリースタグ
 
 `fileVersion`: あなたのアドオンのバージョン。バージョンは [semantic versions](http://semver.org/) に則り記入する
 
