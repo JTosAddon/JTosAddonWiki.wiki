@@ -70,6 +70,10 @@ exit
 * TreeOfSaviorJP/dataに **作成したipfファイル** を設置
 * ToSを起動してログイン後にチャット欄に **"hello world!"** って表示されれば成功
 
+### デバッグとか
+* TreeOfSaviorJP直下にluaファイルを設置しておくと、DevCon上からのdofile関数実行で読むことができる
+    * 例: `dofile("..\\test.lua")`
+
 ### おまけ
 * ON_INIT関数を使いたい場合はxmlが必要
 * xml最小構成は以下の通り
