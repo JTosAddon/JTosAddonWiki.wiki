@@ -2,12 +2,19 @@ clone from https://github.com/Excrulon/Tree-of-Savior-Addon-Manager
 
 # アドオンマネージャの追加の仕方
 
-あなたのリポジトリにアドオン毎にリリースを公開する　
-![](../../../blob/master/images/createRelease.PNG)
-　
-![](../../blob/master/images/releaseTag.PNG)
+## あなたのリポジトリにアドオン毎にリリースを公開する　
+releaseページに移動する
 
-[Addons](https://github.com/JTosAddon/Addons/blob/master/addons.json) を下記の例の用に編集又はプルリクエストを送る  
+
+![](https://github.com/JTosAddon/JTosAddonWiki/raw/master/images/createRelease.PNG)
+①をクリック  　
+
+___
+![](https://github.com/JTosAddon/JTosAddonWiki/raw/master/images/releaseTag.PNG)
+①と②にアドオンの名前を入力する(この名前はaddons.jsonのreleasetagに入力する)  
+
+___
+[Addons](https://github.com/JTosAddon/Addons/blob/master/addons.json) に下記の例のようにあなたのアカウント名とリポジトリ名を編集又はプルリクエストで追記する  
 
 ```json
 {
