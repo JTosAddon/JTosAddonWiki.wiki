@@ -48,7 +48,7 @@ ___
 		"file" : "experienceviewer",
 		"extension" : "ipf",
 		"fileVersion" : "v1.0.0",
-		"releaseTag" : "v1.0.0",
+		"releaseTag" : "experienceviewer",
 		"unicode" : "⛄",
 		"description" : "Displays various experience values such as current experience, required experience, current percent, experience gained on last kill, kills til next level, experience per hour, and estimated time until level up.",
 		"tags" : [
@@ -61,7 +61,7 @@ ___
 		"file" : "mapfogviewer",
 		"extension" : "ipf",
 		"fileVersion" : "v1.0.0",
-		"releaseTag" : "v1.0.0",
+		"releaseTag" : "mapfogviewer",
 		"unicode" : "⛄",
 		"description" : "Displays the fog on the map as red tiles instead of the hard to see default fog. Makes exploration really easy!",
 		"tags" : [
