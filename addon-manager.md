@@ -1,0 +1,79 @@
+clone from https://github.com/Excrulon/Tree-of-Savior-Addon-Manager
+
+# アドオンマネージャの追加の仕方
+
+あなたのリポジトリにアドオン毎にリリースを公開する　
+!()[../images/createRelease.PNG]
+　
+!()[../images/releaseTag.PNG]
+
+[Addons](https://github.com/JTosAddon/Addons/blob/master/addons.json) を下記の例の用に編集又はプルリクエストを送る  
+
+```json
+{
+	"sources" : [
+		{
+			"repo" : "Excrulon/Test-Addon"
+		},
+		{
+			"repo" : "TehSeph/tos-addons"
+		},
+		{
+			"repo" : "MizukiBelhi/ExtendedUI"
+		},
+		{
+			"repo" : "Miei/TOS-lua"
+		}
+	]
+}
+```
+
+その後、あなたのアドオンを管理しているリポジトリに addons.jsonを下記の例にそって作成する。
+```json
+[
+	{
+		"name" : "Experience Viewer",
+		"file" : "experienceviewer",
+		"extension" : "ipf",
+		"fileVersion" : "v1.0.0",
+		"releaseTag" : "v1.0.0",
+		"unicode" : "⛄",
+		"description" : "Displays various experience values such as current experience, required experience, current percent, experience gained on last kill, kills til next level, experience per hour, and estimated time until level up.",
+		"tags" : [
+			"experience",
+			"ui"
+		]
+	},
+	{
+		"name" : "Map Fog Viewer",
+		"file" : "mapfogviewer",
+		"extension" : "ipf",
+		"fileVersion" : "v1.0.0",
+		"releaseTag" : "v1.0.0",
+		"unicode" : "⛄",
+		"description" : "Displays the fog on the map as red tiles instead of the hard to see default fog. Makes exploration really easy!",
+		"tags" : [
+			"map",
+			"minimap",
+			"fog",
+			"exploration"
+		]
+	}
+]
+```
+
+`name`: アドオンマネージャーで表示される名前。何でもいい。(日本語可だが、英語の方が望ましい)
+
+`releaseTag`: あなたのリポジトリで管理されているリリースのタイトル
+
+`fileVersion`: あなたのアドオンのバージョン。バージョンは [semantic versions](http://semver.org/) に則り記入する
+
+`file`: あなたのIPFファイルの名前。(拡張子は除く)
+
+`extension`: ipfと書けばよい
+
+`unicode`: ファイル名に追加する機種依存文字。☃など
+
+`description`: アドオンの詳細。アドオンマネージャーに表示される。(日本語可)
+
+`tags`: アドオンマネージャに表示されるタグ。ui,chatなど
