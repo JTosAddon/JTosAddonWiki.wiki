@@ -3,7 +3,7 @@ clone from https://github.com/Excrulon/Tree-of-Savior-Addon-Manager
 # アドオンマネージャの追加の仕方
 
 あなたのリポジトリにアドオン毎にリリースを公開する　
-![](../images/createRelease.PNG)
+![](../blob/master/images/createRelease.PNG)
 　
 ![](../images/releaseTag.PNG)
 
