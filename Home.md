@@ -5,6 +5,7 @@
 * [アドオンマネージャへの登録手順](addon-manager)
 
 ## *Tutorial*
+* [テンプレート](addon-template)
 * [アドオン作成手順A](アドオンの作り方)
 * [アドオン作成手順B](アドオン作成手順(mythzeal版))
 
