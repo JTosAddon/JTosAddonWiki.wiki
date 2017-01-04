@@ -1,0 +1,1 @@
+[ここ](https://github.com/JTosAddon/JTosAddonWiki)にあるtemplate.luaとtemplate.xmlをダウンロードする
