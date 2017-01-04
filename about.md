@@ -6,7 +6,8 @@
 
 2. upload fileを選んで画像をUPします  
 
-3. その後画像のみを表示等でraw.githubusercontentと付いたURLを取得 <br>EX ) `raw.githubusercontent.com/JTosAddon/JTosAddonWiki/master/images/torahamu_memo.png`
+3. その後ダウンロードのURL、rawと付いたものを取得  
+ex) `https://github.com/JTosAddon/JTosAddonWiki/raw/master/images/createRelease.PNG`
     
-4. Markdouwnでは`![name](url)`のように記述します
-
+4. Markdouwnでは`![](url)`のように記述します
+ex) `![](https://github.com/JTosAddon/JTosAddonWiki/raw/master/images/createRelease.PNG)`
