@@ -1,19 +1,27 @@
-# Home
-## テンプレとか作業の仕方とかメモとか
-* [画像の乗っけ方](about)  
-* [アドオンマネージャへの登録仕方](addon-manager)
+## *Wiki*
+* [画像の乗っけ方](about)
 
-## 概要
-* [アドオンの作り方](アドオンの作り方)  
-* [アドオン作成手順(mythzeal版)](アドオン作成手順(mythzeal版))  
-* [[様々なIDについて]]
-* [[Frameについて]]
+## *Addon Manager*
+* [アドオンマネージャへの登録手順](addon-manager)
 
-## document
+## *Tutorial*
+* [アドオン作成手順A](アドオンの作り方)
+* [アドオン作成手順B](アドオン作成手順(mythzeal版))
+
+## *Tips*
+* [ID(固有値)概要](様々なIDについて)
+* [frame概要](Frameについて)
+
+## *Document*
 * [[frameDoc]]
 * [[itemDoc]]
+* [[timer]]
 
-## 関数リスト
-* [frameの型で扱える関数](frameTypeFuncList)  
-* [sessionで扱える関数](sessionFuncList)  
-* [uiで扱える関数](uiFuncList)
+## *Analyzed Data*
+* [[frameTypeFuncList]]
+* [[sessionFuncList]]
+* [[uiFuncList]]
+
+## *Memo*
+* [[雑なメモ]]
+* [[アドオン案]]
