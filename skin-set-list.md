@@ -188,6 +188,12 @@
 <skin name="pay_charge_btn" texture="\skin\paid_skin.tga">
 <skin name="pay_charge_btn_cursoron" texture="\skin\paid_skin.tga">
 <skin name="pay_charge_btn_clicked" texture="\skin\paid_skin.tga">
+<skin name="chat_whisperskin_btn" texture="\skin\chat_skin.tga">
+<skin name="chat_whisperskin_btn_cursoron" texture="\skin\chat_skin.tga">
+<skin name="chat_whisperskin_btn_clicked" texture="\skin\chat_skin.tga">
+<skin name="chat_tab_btn" texture="\skin\chat_skin.tga">
+<skin name="chat_tab_btn_cursoron" texture="\skin\chat_skin.tga">
+<skin name="chat_tab_btn_clicked" texture="\skin\chat_skin.tga">
 <skin name="test_frame_top" texture="\skin\pip_test.tga">
 <skin name="test_frame_topf1" texture="\skin\pip_test.tga">
 <skin name="test_frame_midle" texture="\skin\pip_test.tga">
@@ -204,6 +210,7 @@
 <skin name="test_win_help" texture="\skin\pip_test.tga">
 <skin name="test_win_tool" texture="\skin\pip_test.tga">
 <skin name="test_skill_skin" texture="\skin\pip_test.tga">
+<skin name="test_skill_skin2" texture="\skin\pip_test_item.tga">
 <skin name="test_mainquest_skin" texture="\skin\pip_test.tga">
 <skin name="test_subquest_skin" texture="\skin\pip_test.tga">
 <skin name="test_repeatquest_skin" texture="\skin\pip_test.tga">
@@ -218,6 +225,8 @@
 <skin name="test_Item_gemtooltip_bg" texture="\skin\pip_test_item.tga">
 <skin name="test_arow" texture="\skin\pip_test.tga">
 <skin name="tab2" texture="\skin\pip_test.tga">
+<skin name="tab3" texture="\skin\PVP_skin.tga">
+<skin name="tab2_marketgender" texture="\skin\market_skin.tga">
 <skin name="test_socket_topskin" texture="\skin\pip_test_item.tga">
 <skin name="test_com_winbg" texture="\skin\card_battle.tga">
 <skin name="test_com_losebg" texture="\skin\card_battle.tga">
@@ -258,8 +267,38 @@
 <skin name="guildbattle_win_bg" texture="\skin\PVP_skin.tga">
 <skin name="guildbattle_lose_name" texture="\skin\PVP_skin.tga">
 <skin name="guildbattle_win_name" texture="\skin\PVP_skin.tga">
-<skin name="normal_item_tootip_skin" texture="\skin\normal_item_tootip.tga">
 <skin name="popup_floor_skin" texture="\skin\popup_floor.tga">
+<skin name="tooltip_nextskill" texture="\skin\pip_test_item.tga">
+<skin name="market_coupon_skin" texture="\skin\market_skin.tga">
+<skin name="barrack_group_skin" texture="\skin\barrack.tga">
+<skin name="nisms_skin" texture="\skin\nisms_skin.tga">
+<skin name="normal_item_tootip_skin" texture="\skin\normal_item_tootip.tga">
+<skin name="indun_skin" texture="\skin\indun_skin.tga">
+<skin name="indun_bottom_skin" texture="\skin\indun_skin.tga">
+<skin name="indunbeasoo_skin" texture="\skin\indun_skin.tga">
+<skin name="rank_reset_midlebg" texture="\skin\pip_test_item.tga">
+<skin name="test_keyque_skin" texture="\skin\keynbet.tga">
+<skin name="test_skillswicoolgaug">
+<skin name="test_skillswicoolgaugB">
+<skin name="test_skillswi_skinC" texture="\skin\keynbet.tga">
+<skin name="test_betrum_team_r_skin" texture="\skin\keynbet.tga">
+<skin name="test_betrum_team_b_skin" texture="\skin\keynbet.tga">
+<skin name="test_betrum_teamt_r_skin" texture="\skin\keynbet.tga">
+<skin name="test_betrum_teamt_b_skin" texture="\skin\keynbet.tga">
+<skin name="test_betrum_killinfo_skin" texture="\skin\keynbet.tga">
+<skin name="test_betrum_me_skin" texture="\skin\keynbet.tga">
+<skin name="test_betrum_partresp_skin" texture="\skin\keynbet.tga">
+<skin name="test_betrum_toc_skin" texture="\skin\keynbet.tga">
+<skin name="test_betrum_scorecut_skin" texture="\skin\keynbet.tga">
+<skin name="test_betrum_myresp_skin" texture="\skin\keynbet.tga">
+<skin name="test_betrum_scoretitle_skin" texture="\skin\keynbet.tga">
+<skin name="test_betrum_scoreboardT_skin" texture="\skin\keynbet.tga">
+<skin name="test_betrum_myrespgau" texture="\skin\keynbet.tga">
+<skin name="test_betrum_myrespgauB" texture="\skin\keynbet.tga">
+<skin name="test_betrum_partrespgau" texture="\skin\keynbet.tga">
+<skin name="test_betrum_partrespgauB" texture="\skin\keynbet.tga">
+<skin name="test_betrum_timegau" texture="\skin\keynbet.tga">
+<skin name="test_betrum_timegauB" texture="\skin\keynbet.tga">
 <skin name="button_companion" texture="\skin\barrack.tga">
 <skin name="button_companion_cursoron" texture="\skin\barrack.tga">
 <skin name="button_companion_clicked" texture="\skin\barrack.tga">
@@ -287,6 +326,8 @@
 <skin name="textbutton_market_joo_clicked" texture="\skin\market_skin.tga">
 <skin name="radiobutton" texture="\skin\button.tga">
 <skin name="radiobutton_2" texture="\skin\button.tga">
+<skin name="MCC_checkbox" texture="\skin\MCC_skin.tga">
+<skin name="rankreset_checkbox" texture="\skin\pip_test_item.tga">
 <skin name="checkbox" texture="\skin\mainframe_A.tga">
 <skin name="checkbox_mini" texture="\skin\mainframe_A.tga">
 <skin name="chat_Whisper_talkskin" texture="\skin\HUD.tga">
@@ -392,6 +433,7 @@
 <skin name="labelline_def_2" texture="\skin\tooltip_skin_3.tga">
 <skin name="labelline_def" texture="\skin\mainframe_A.tga">
 <skin name="droplist_normal" texture="\skin\mainframe_A.tga">
+<skin name="droplist_normal2" texture="\skin\pip_test.tga">
 <skin name="Char1_1_F" texture="\skin\mainframe_04.tga">
 <skin name="Char2_1_F" texture="\skin\mainframe_04.tga">
 <skin name="Char3_1_F" texture="\skin\mainframe_04.tga">
@@ -422,4 +464,5 @@
 <skin name="skill_squaier_slot" texture="\skin\tooltip_skin_3.tga">
 <skin name="lens_slot" texture="\skin\pip_test.tga">
 <skin name="decal_slot" texture="\skin\pip_test.tga">
+
 ```
