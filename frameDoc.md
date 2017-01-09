@@ -91,9 +91,13 @@ ___
 * {option}{/}で囲むことでサイズなどを指定できる 
 
 #### option
-  * {#FFFFFF} 文字色指定  
-  * {s16}文字サイズ指定  
-  * {@st41} スタイルシート指定（色とかサイズ一括。stylesheet.xmlに定義あり）
+* {#FFFFFF} 文字色指定
+* {s16} 文字サイズ指定
+* {b} bold
+* {i} Italic
+* {ds} dropShadow
+* {ol} outLine
+* {@st41} スタイルシート指定（色とかサイズ一括。stylesheet.xmlに定義あり）
 
 ### ex) `frame:SetText("{#FF0000} {s20} hogehoge {/}{/}")`
 
