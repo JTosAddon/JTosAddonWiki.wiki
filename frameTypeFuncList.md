@@ -1,5 +1,12 @@
 # frameの型で扱える関数
-```
+
+## 基本的なこと
+* `ui.GetFrame()`や`frame:GetChild()`で取得できるオブジェクトは全て`ui::CObject`型である
+* 他のUI型(`ui::CRichText`など)は全て`ui::CObject`を継承している
+* `ShowWindow()`などの`ui::CObject`で定義されている関数を使う分にはキャストは不要
+* 例えば`ui::CAddOnTimer`の`Start()`を使いたい場合は、`tolua.cast()`でキャストしないと使えない
+
+```lua
 [CSlotFolder]=table {
 ..[SetDropSound]=function :C function
 ..[GetSlotIndex]=function :C function
