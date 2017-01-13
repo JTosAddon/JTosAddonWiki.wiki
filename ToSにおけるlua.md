@@ -96,19 +96,43 @@ XMLに書かれたイベント時のスクリプト(先述のLBtnUpScpなど)が
 ### **C++層**がイベント登録を受け付けている部分
 * HotKey処理
 * 自分で登録依頼したイベント
-    * LBtnUpScp (CObject) 
-    * LBtnDownScp (CObject) 
-    * RBtnDownScp (CObject) 
-    * LBtnDblClickScp (CObject) 
-    * EnterKeyScp (CEditControl)
-    * OnCoolTimeEndScp (CIcon)
-    * OnCoolTimeUpdateScp (CIcon)
-    * OnEnableScp (CIcon)
-    * DumpScp (CIcon)
-    * EnableUpdateScp (CIcon)
-    * EnableUpdateScp (CIcon)
 
+| 名称 | クラス | SetEventScriptの引数 | 備考 |
+| ---- | ---- | ---- | ---- |
+| LBtnDownScp	 | CObject	 | ui.LBUTTONDOWN =0	 | lua上にSet関数	 |
+| LBtnUpScp	 | CObject	 | ui.LBUTTONUP =1	 | lua上にSet関数	 |
+| 	 | 	 | ui.LBUTTONDBLCLICK =2	 | 	 |
+| 	 | 	 | ui.LBUTTONPRESSED =3	 | 	 |
+| RBtnDownScp	 | CObject	 | ui.RBUTTONDOWN =4	 | lua上にSet関数	 |
+| 	 | 	 | ui.RBUTTONUP =5	 | 	 |
+| LBtnDblClickScp	 | CObject	 | ui.RBUTTONDBLCLICK =6	 | lua上にSet関数	 |
+| 	 | 	 | ui.RBUTTONPRESSED =7	 | 	 |
+| 	 | 	 | ui.MOUSEMOVE =8	 | 	 |
+| 	 | 	 | ui.MOUSEWHEEL =9	 | 	 |
+| 	 | 	 | ui.ROLLOVER =10	 | 	 |
+| 	 | 	 | ui.ROLLOUT =11	 | 	 |
+| EnterKeyScp	 | CEditControl	 | ui.ENTERKEY =12	 | lua上にSet関数	 |
+| 	 | 	 | ui.DROP =13	 | 	 |
+| 	 | 	 | ui.POP =14	 | 	 |
+| 	 | 	 | ui.LOST_FOCUS =15	 | 	 |
+| 	 | 	 | ui.SCROLL =16	 | 	 |
+| 	 | 	 | ui.RESIZE =17	 | 	 |
+| 	 | 	 | ui.EVENTCOUNT =18	 | 	 |
+| OpenScp	 | CFrame	 | 	 | xmlでの定義のみ?	 |
+| CloseScp	 | CFrame	 | 	 | xmlでの定義のみ?	 |
+| DragScp	 | CObject	 | 	 | lua上にSet関数	 |
+| FocusingScp	 | CEditControl	 | 	 | lua上にSet関数	 |
+| LostFocusingScp	 | CEditControl	 | 	 | lua上にSet関数	 |
+| TypingScp	 | CEditControl	 | 	 | lua上にSet関数	 |
+| SimonyListScp	 | CDropList	 | 	 | lua上にSet関数	 |
+| SelectedScp	 | CDropList	 | 	 | lua上にSet関数	 |
+| NumChangeScp	 | CNumUpDown	 | 	 | lua上にSet関数	 |
+| OnCoolTimeEndScp	 | CIcon	 | 	 | lua上にSet関数	 |
+| OnCoolTimeUpdateScp	 | CIcon	 | 	 | lua上にSet関数	 |
+| OnEnableScp	 | CIcon	 | 	 | lua上にSet関数	 |
+| OnCoolTimeEndScp	 | CIcon	 | 	 | lua上にSet関数	 |
+| DumpScp	 | CIcon	 | 	 | lua上にSet関数	 |
+| EnableUpdateScp	 | CIcon	 | 	 | lua上にSet関数	 |
 
-
-
+※一部イベントはCObject:SetEventScriptで設定可能
 
