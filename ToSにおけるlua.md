@@ -70,11 +70,11 @@ XMLに書かれたイベント時のスクリプト(先述のLBtnUpScpなど)が
 * CHAT_SYSTEM
 
 ### **lua層**で参照できる**C++層**の関数の実行
-*ui.XXX　＝　ui::XXX
-*session.XXX　＝　session::XXX
+* ui.XXX　＝　ui::XXX
+* session.XXX　＝　session::XXX
 
 
 ### **C++層**がイベント登録を受け付けている部分
-*HotKey処理
-*自分度登録依頼したイベント
-**LBtnUpScp
+* HotKey処理
+* 自分度登録依頼したイベント
+** LBtnUpScp
