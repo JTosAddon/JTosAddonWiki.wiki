@@ -66,12 +66,15 @@ XMLに書かれたイベント時のスクリプト(先述のLBtnUpScpなど)が
 * **C++層**がイベント登録を受け付けている部分に関する関数登録と実行
 
 ### C++層が固定的に呼び出してくる関数
-| Frameに対するXXX_ON_INIT | 自作フレームで非常に役立つ |
-| CHAT_SYSTEM |  |
+* Frameに対するXXX_ON_INIT
+* CHAT_SYSTEM
 
 ### **lua層**で参照できる**C++層**の関数の実行
+*ui.XXX　＝　ui::XXX
+*session.XXX　＝　session::XXX
 
 
 ### **C++層**がイベント登録を受け付けている部分
-| HotKey処理 |  |
-| LBtnUpScp |  |
+*HotKey処理
+*自分度登録依頼したイベント
+**LBtnUpScp
