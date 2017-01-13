@@ -72,24 +72,24 @@ XMLに書かれたイベント時のスクリプト(先述のLBtnUpScpなど)が
 
 ### **lua層**で参照できる**C++層**の関数の実行
 
-| lua上の関数 | C++上の関数 | C++上のクラス宣言 |
-| ---- | ---- | ---- |
-| option.XXX | option::XXX | namespace option |
-| addon.XXX | addon::XXX | namespace addon |
-| session.XXX | session::XXX | namespace session |
-| ui.XXX | ui::XXX | namespace ui |
-| CObject:XXX | ui::CObject::XXX | namespace ui  class CObject |
-| CFrame:XXX | ui::CFrame::XXX | namespace ui  class CFrame : CObject |
-| CContextMenuFrame:XXX | ui::CContextMenuFrame::XXX | namespace ui  class CContextMenuFrame : CObject |
-| CGroupBox:XXX | ui::CGroupBox::XXX | namespace ui  class CGroupBox : CObject |
-| CListBox:XXX | ui::CListBox::XXX | namespace ui  class CListBox : CObject |
-| CDropList:XXX | ui::CDropList::XXX | namespace ui  class CDropList : CObject |
-| CGauge:XXX | ui::CGauge::XXX | namespace ui  class CGauge : CObject |
-| CRichText:XXX | ui::CRichText::XXX | namespace ui  class CRichText : CObject |
-| CEditControl:XXX | ui::CEditControl::XXX | namespace ui  class CEditControl : CObject |
-| CButton:XXX | ui::CButton::XXX | namespace ui  class CButton : CObject |
-| CPicture:XXX | ui::CPicture::XXX | namespace ui  class CPicture : CObject |
-| CControlSet:XXX | ui::CControlSet::XXX | namespace ui  class CControlSet : CObject |
+| lua上の関数 | C++上のクラス宣言 |
+| ---- | ---- |
+| option.XXX	 | namespace option |
+| addon.XXX	 | namespace addon |
+| session.XXX	 | namespace session |
+| ui.XXX	 | namespace ui |
+| CObject:XXX	 | namespace ui  class CObject |
+| CFrame:XXX	 | namespace ui  class CFrame : CObject |
+| CContextMenuFrame:XXX	 | namespace ui  class CContextMenuFrame : CObject |
+| CGroupBox:XXX	 | namespace ui  class CGroupBox : CObject |
+| CListBox:XXX	 | namespace ui  class CListBox : CObject |
+| CDropList:XXX	 | namespace ui  class CDropList : CObject |
+| CGauge:XXX	 | namespace ui  class CGauge : CObject |
+| CRichText:XXX	 | namespace ui  class CRichText : CObject |
+| CEditControl:XXX	 | namespace ui  class CEditControl : CObject |
+| CButton:XXX	 | namespace ui  class CButton : CObject |
+| CPicture:XXX	 | namespace ui  class CPicture : CObject |
+| CControlSet:XXX	 | namespace ui  class CControlSet : CObject |
 
 ※ごく一部のみ　詳細はscriptapi.ipf参照 (ただしこれも現状の完璧ではない模様)
 
