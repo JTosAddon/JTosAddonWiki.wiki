@@ -73,8 +73,9 @@ XMLに書かれたイベント時のスクリプト(先述のLBtnUpScpなど)が
 * ui.XXX　＝　ui::XXX
 * session.XXX　＝　session::XXX
 
+※scriptapi.ipf参照
 
 ### **C++層**がイベント登録を受け付けている部分
 * HotKey処理
-* 自分度登録依頼したイベント
-** LBtnUpScp
+* 自分で登録依頼したイベント
+    * LBtnUpScp
