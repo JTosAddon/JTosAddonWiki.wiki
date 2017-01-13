@@ -71,7 +71,7 @@ XMLに書かれたイベント時のスクリプト(先述のLBtnUpScpなど)が
 
 ### **lua層**で参照できる**C++層**の関数の実行
 
-| lua上の関数 | C++上のクラス | C++上の宣言 |
+| lua上の関数 | C++上の関数 | C++上のクラス宣言 |
 | ---- | ---- | ---- |
 | option.XXX | option::XXX | namespace option |
 | addon.XXX | addon::XXX | namespace addon |
