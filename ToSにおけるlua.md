@@ -70,12 +70,44 @@ XMLに書かれたイベント時のスクリプト(先述のLBtnUpScpなど)が
 * CHAT_SYSTEM
 
 ### **lua層**で参照できる**C++層**の関数の実行
-* ui.XXX　＝　ui::XXX
-* session.XXX　＝　session::XXX
 
-※scriptapi.ipf参照
+| ui.XXX | ui::XXX | namespace ui |
+| ---- | ---- | ---- |
+| option.XXX | option::XXX | namespace option |
+| addon.XXX | addon::XXX | namespace addon |
+| session.XXX | session::XXX | namespace session |
+| ui.XXX | ui::XXX | namespace ui |
+| CObject:XXX | ui::CObject::XXX | namespace ui  class CObject |
+| CFrame:XXX | ui::CFrame::XXX | namespace ui  class CFrame : CObject |
+| CContextMenuFrame:XXX | ui::CContextMenuFrame::XXX | namespace ui  class CContextMenuFrame : CObject |
+| CGroupBox:XXX | ui::CGroupBox::XXX | namespace ui  class CGroupBox : CObject |
+| CListBox:XXX | ui::CListBox::XXX | namespace ui  class CListBox : CObject |
+| CDropList:XXX | ui::CDropList::XXX | namespace ui  class CDropList : CObject |
+| CGauge:XXX | ui::CGauge::XXX | namespace ui  class CGauge : CObject |
+| CRichText:XXX | ui::CRichText::XXX | namespace ui  class CRichText : CObject |
+| CEditControl:XXX | ui::CEditControl::XXX | namespace ui  class CEditControl : CObject |
+| CButton:XXX | ui::CButton::XXX | namespace ui  class CButton : CObject |
+| CPicture:XXX | ui::CPicture::XXX | namespace ui  class CPicture : CObject |
+| CControlSet:XXX | ui::CControlSet::XXX | namespace ui  class CControlSet : CObject |
+
+※ごく一部のみ　詳細はscriptapi.ipf参照 (ただしこれも現状の完璧ではない模様)
 
 ### **C++層**がイベント登録を受け付けている部分
 * HotKey処理
 * 自分で登録依頼したイベント
-    * LBtnUpScp
+    * LBtnUpScp (CObject) 
+    * LBtnDownScp (CObject) 
+    * RBtnDownScp (CObject) 
+    * LBtnDblClickScp (CObject) 
+    * EnterKeyScp (CEditControl)
+    * OnCoolTimeEndScp (CIcon)
+    * OnCoolTimeUpdateScp (CIcon)
+    * OnEnableScp (CIcon)
+    * DumpScp (CIcon)
+    * EnableUpdateScp (CIcon)
+    * EnableUpdateScp (CIcon)
+
+
+
+
+
