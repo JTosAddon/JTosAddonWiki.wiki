@@ -1,3 +1,4 @@
+
 | RESET_ABILITY_UP	 | addon.ipf\abilitylist\abilitylist.lua	 | UPDATE_ABILITYLIST	 |
 | RESET_ABILITY_ACTIVE	 | addon.ipf\abilitylist\abilitylist.lua	 | REFRESH_ABILITY_ACTIVE	 |
 | ABILSHOP_OPEN	 | addon.ipf\abilityshop\abilityshop.lua	 | ON_ABILITYSHOP_OPEN	 |
