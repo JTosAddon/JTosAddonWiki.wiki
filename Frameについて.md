@@ -94,7 +94,7 @@ hoge ┬ hoge.lua
      └ hoge2.jpg(bmp,jpg,png,tga...)
 ```
 
-hoge.skin　※表示区域をrectで指定する。
+hoge.skn　※表示区域をrectで指定する。
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <skinset name="スキンセットの名前">
