@@ -80,3 +80,32 @@ frameObjの子要素を作成した後そのobjを返す関数
 どちらも殆ど同じ意味を持つが、すでに子要素が作成されている場合は下を使うほうが良いだろう  
 しかし、上を使わなければいけない必要性はほとんどない
 
+
+##画像の取り扱い
+自前で用意した画像をTOS内で使う場合は、以下のxml構文で記述した拡張子sknを用意する。  
+クライアントluaで参考になるもの
+ui.lua/fixframe/newcredit  
+```
+構成  
+hoge ┬ hoge.lua
+     ├ hoge.xml
+     ├ hoge.skn
+     ├ hoge1.jpg(bmp,jpg,png,tga...)
+     └ hoge2.jpg(bmp,jpg,png,tga...)
+```
+
+hoge.skin　※表示区域をrectで指定する。
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<skinset name="スキンセットの名前">
+    <imagelist category="イメージリストネーム">
+        <image name="イメージネーム" file="hoge\hoge1.jpg" imgrect="0 0 100 100" />
+        <image name="イメージネーム" file="hoge\hoge2.jpg" imgrect="0 0 200 200" />
+    </imagelist>
+</skinset>
+```
+
+hoge.lua でイメージネームを呼び出す
+```
+hoge:SetImage("イメージネーム");
+```
