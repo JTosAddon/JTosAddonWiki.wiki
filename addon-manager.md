@@ -19,7 +19,7 @@ ___
 例）experienceviewer-v1.0.0.ipf
 
 ___
-[Addons](https://github.com/JTosAddon/Addons/blob/master/addons.json) に下記の例のようにあなたのアカウント名とリポジトリ名を編集又はプルリクエストで追記する  
+[Addons/managers.json](https://github.com/JTosAddon/Addons/blob/master/managers.json) に下記の例のようにあなたのアカウント名とリポジトリ名を編集又はプルリクエストで追記する  
 
 ```json
 {
