@@ -12,7 +12,7 @@
 ## *Tips*
 * [ID(固有値)概要](様々なIDについて)
 * [frame概要](Frameについて)
-* [skinImage](外部画像ファイルの組み込み)
+* [外部画像ファイルの組み込み](skinImage)
 
 ## *Document*
 * [[frameDoc]]
