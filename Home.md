@@ -31,9 +31,9 @@
 * [外部画像ファイルの組み込み](skinImage)
 
 ## *Document*
-* [[frameDoc]]
-* [[itemDoc]]
-* [[timer]]
+* [Frame](frameDoc)
+* [Item](アイテム情報の取得のしかた)
+* [Timer](timer)
 
 ## *Analyzed Data*
 * [[frameTypeFuncList]]
