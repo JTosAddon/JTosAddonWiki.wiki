@@ -32,7 +32,7 @@
 
 ## *Document*
 * [Frame](frameDoc)
-* [Item](アイテム情報の取得のしかた)
+* [Item](アイテム情報の取得の仕方)
 * [Timer](timer)
 
 ## *Analyzed Data*
