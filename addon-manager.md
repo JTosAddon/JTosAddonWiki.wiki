@@ -47,9 +47,10 @@ ___
 		"name" : "Experience Viewer",
 		"file" : "experienceviewer",
 		"extension" : "ipf",
-		"fileVersion" : "v1.0.0",
+		"fileVersion" : "v1.0.1",
 		"releaseTag" : "experienceviewer",
 		"unicode" : "⛄",
+                "updateInfo":"v1.0.1 fixed some issue.",
 		"description" : "Displays various experience values such as current experience, required experience, current percent, experience gained on last kill, kills til next level, experience per hour, and estimated time until level up.",
 		"tags" : [
 			"experience",
@@ -85,6 +86,8 @@ ___
 `extension`: ipfと書けばよい
 
 `unicode`: ファイル名に追加する機種依存文字。☃など
+
+`updateInfo`: アドオンの一言更新メモ。アドオンマネージャーに表示される。(日本語可)
 
 `description`: アドオンの詳細。アドオンマネージャーに表示される。(日本語可)
 
